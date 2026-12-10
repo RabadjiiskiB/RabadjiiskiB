@@ -81,7 +81,7 @@ I follow my own checklist built from the roadmap.sh tracks. Boxes get ticked onl
 - [ ] Software design: clean code, SOLID, design patterns, Scrum
 - [ ] AI and agents: building tool-using agents with LLM APIs (currently doing Claude Academy)
 
-[![roadmap.sh](https://roadmap.sh/card/tall/6a13ae6411fa913c06339a05?variant=dark&roadmaps=python%2Cdjango%2Clinux%2Cgit-github)](https://roadmap.sh)
+[![roadmap.sh](https://roadmap.sh/card/tall/6a13ae6411fa913c06339a05?variant=dark&roadmaps=python%2Cdjango%2Clinux%2Cbackend)](https://roadmap.sh)
 
 ---
 
